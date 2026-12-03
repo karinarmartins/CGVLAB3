@@ -6,8 +6,8 @@
 
 ## Identificação
 
-- **Nome**: <mark>`<preencher>`</mark>
-- **Cartão UFRGS:** <mark>`<preencher>`</mark>
+- **Nome**: <mark>`Karina Ribeiro Martins`</mark>
+- **Cartão UFRGS:** <mark>`00590451`</mark>
 
 ## Dados utilizados
 
@@ -17,48 +17,29 @@
 > - Se houver mais de um conjunto de dados, liste todos separadamente.
 > - Para cada conjunto de dados, inclua também uma **descrição curta** explicando os dados.
 
-1. **Dataset 1**: <mark>`<link>`</mark>
-    * **Descrição curta**: <mark>`<preencher>`</mark>
-2. **Dataset 2**: <mark>`<link>`</mark>
-    * **Descrição curta**: <mark>`<preencher>`</mark>
-3. ...
+1. **Dataset 1**: <mark>`https://datacommons.org/browser/Annual_Amount_Emissions_CarbonDioxide`</mark>
+    * **Descrição curta**: <mark>`Variável de emissões anuais de CO2 por país, a fonte original é a OECD. Unidade: toneladas por ano. Período usado: 1990-2023`</mark>
+2. **Dataset 2**: <mark>`https://datacommons.org/browser/Count_Person`</mark>
+    * **Descrição curta**: <mark>`População por país, usada para calcular a emissão por habitante.`</mark>
+3. **Dataset 3**: <mark>`https://www.naturalearthdata.com/downloads/110m-cultural-vectors/`</mark>
+    * **Descrição curta**: <mark>`Contornos e centro geográfico dos países. Usado para desenhar o mapa.`</mark>
 
 ## Código-fonte da visualização
 
-> [!IMPORTANT]
->
-> - Indique abaixo onde está, dentro deste repositório, o código-fonte usado para gerar a visualização.
+- **Arquivo principal**: <mark>`vis/vis3d.py`</mark>
+- **Arquivos complementares (se houver)**: <mark>`vis/baixar_dados.py, vis/requirements.txt, vis/serie_co2.csv, vis/mundo_co2.csv, vis/ne_110m_admin_0_countries.geojson`</mark>
 
-- **Arquivo principal**: <mark>`<preencher>`</mark>
-- **Arquivos complementares (se houver)**: <mark>`<preencher>`</mark>
+## Imagem da visualização gerada 
 
-## Imagem da visualização gerada
-
-> [!IMPORTANT]
->
-> - Insira aqui uma imagem da visualização criada por você. Troque `imagem-da-visualizacao.png` pelo caminho correto do arquivo no repositório. 
-> - Se você criou alguma visualização interativa, então descreva aqui como acessá-la. Por exemplo, se for uma página HTML, coloque o link, ou se for uma visualização 3D, descreva como compilar e executar o código. 
-
-<mark>`<preencher abaixo>`</mark>
-
-![Visualização resultante](imagem-da-visualizacao.png)
+![Visualização resultante](vis/vis3d.png)
+**Abrir a versão interativa**:<mark> `abrir vis/vis3d.html no navegador`.</mark>
 
 ## Descrição da visualização
 
 ### Legenda (*caption*)
 
-> [!IMPORTANT]
->
-> - Escreva um texto curto explicando como interpretar a visualização. Descreva os elementos visuais, eixos, cores, símbolos ou interações relevantes.
-> - Este texto seria a legenda (*caption*) que acompanharia a figura em uma publicação, por exemplo.
-
-<mark>`<preencher>`</mark>
+<mark>`Mapa-múndi com colunas 3D que mostra as emissões anuais de CO₂ por país, de 1990 a 2023 (dados da OECD, obtidos via Data Commons). A altura de cada coluna é proporcional ao total emitido no ano, e a cor indica as emissões por habitante (toneladas por ano), em escala logarítmica de 0,3 a 30 t: quanto mais escura, maior a emissão por habitante (legenda no canto inferior direito do mapa). Abaixo, à esquerda, o ranking mostra os 10 maiores emissores do ano selecionado: o comprimento da barra cinza representa o total em Gt (bilhões de toneladas), e o quadrado ao lado, a emissão por habitante, na mesma escala de cor do mapa. À direita, o gráfico de linhas mostra a evolução dos quatro maiores emissores de 2023 (China, EUA, Índia e Rússia), com o ano no eixo x e as emissões em Gt no eixo y; a linha pontilhada marca o ano selecionado. O ano pode ser escolhido clicando nos números, arrastando o controle deslizante ou usando o botão "Animar", que percorre os anos com transições interpoladas. No mapa, é possível arrastar para girar, usar a roda do mouse para zoom e clicar nos botões de região para aproximar uma área. Ao passar o mouse sobre o topo de uma coluna, aparecem a posição do país, o total, a participação mundial e o valor por habitante. Clicar em uma barra ou quadrado do ranking leva o mapa até o país. Sete países ou territórios sem coordenadas (como Singapura e Bahrein) não têm coluna, e Arábia Saudita, Coreia do Norte, República Democrática do Congo e República do Congo não têm dados de 2021 a 2023.`</mark>
 
 ### Conclusão demonstrada pela visualização
 
-> [!IMPORTANT]
->
-> - Escreva uma conclusão curta sobre os dados com base na visualização.
-> - Explique qual insight, padrão ou tendência pode ser observado.
-
-<mark>`<preencher>`</mark>
+<mark>`A China ultrapassou os EUA no total emitido em 2006, mas o menos óbvio aparece nos quadrados do ranking: em 2023, a China já emite mais CO₂ por habitante (8,0 t) que o Japão (7,5 t) e a Alemanha (6,6 t). Em 1990, um chinês emitia em média 1,8 t, menos de um sexto da média alemã (11,8 t). Os EUA ainda emitem 64% mais por habitante que a China (13,1 t contra 8,0 t), mas em 1990 emitiam mais de 10 vezes mais. Ou seja, o total chinês não se explica só pela população grande: por habitante, o país já está acima de várias economias ricas.`</mark>
